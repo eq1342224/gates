@@ -69,35 +69,35 @@ PLACEHOLDER_MARKERS = ("你的", "YOUR_", "YOUR-", "example.com", "yourdomain")
 # 20 个三网优选域名（443）+ 10 个高稳 8443 端口变体；运行前由 Runner 直接做真 CF 探活过滤（零 Worker 额度）
 DEFAULT_EDGE_HOSTS = [
     # 443 优选域名（20 个三网优化核心池）
-    "www.dbs.com.sg:443",                    # 56ms
-    "jobsdb.com:443",                        # 57ms
-    "constitution.congress.gov:443",         # 58ms
-    "linear.app:443",                        # 58ms
-    "funko.com:443",                         # 58ms
-    "53.fs1.hubspotusercontent-na1.net:443", # 58ms
-    "staticdelivery.nexusmods.com:443",      # 59ms
-    "www.dentoncounty.gov:443",              # 59ms
-    "www.crazygames.fr:443",                 # 59ms
-    "www.wto.org:443",                       # 59ms
-    "www.akasantech.com:443",                # 59ms
-    "www.carousell.sg:443",                  # 59ms
-    "prizepicks.com:443",                    # 59ms
-    "www.jp.pima.gov:443",                   # 59ms
-    "stores.staples.com:443",                # 60ms
-    "www.shopify.com:443",                   # 60ms
-    "www.zendesk.com:443",                   # 60ms
-    "login.rockwellautomation.com:443",      # 60ms
-    "www.bis.gov:443",                       # 60ms
-    "www.blibli.com:443",                    # 60ms
-    "www.broadcom.com:443",                  # 61ms
-    "m.iyf.tv:443",                          # 61ms
-    "www.sage.com:443",                      # 61ms
-    "uspto.gov:443",                         # 62ms
-    "www.mastervolt.com:443",                # 62ms
-    "www.vmware.com:443",                    # 62ms
-    "openai.com:443",                        # 62ms
-    "egov.uscis.gov:443",                    # 62ms
-    "versantstore.pearson.com:443",          # 62ms
+    "www.dbs.com.sg:443",                    
+    "jobsdb.com:443",                        
+    "constitution.congress.gov:443",         
+    "linear.app:443",                        
+    "funko.com:443",                         
+    "53.fs1.hubspotusercontent-na1.net:443", 
+    "staticdelivery.nexusmods.com:443",      
+    "www.dentoncounty.gov:443",              
+    "www.crazygames.fr:443",                 
+    "www.wto.org:443",                       
+    "www.akasantech.com:443",                
+    "www.carousell.sg:443",                  
+    "prizepicks.com:443",                    
+    "www.jp.pima.gov:443",                   
+    "stores.staples.com:443",                
+    "www.shopify.com:443",                   
+    "www.zendesk.com:443",                   
+    "login.rockwellautomation.com:443",      
+    "www.bis.gov:443",                       
+    "www.blibli.com:443",                    
+    "www.broadcom.com:443",                  
+    "m.iyf.tv:443",                          
+    "www.sage.com:443",                      
+    "uspto.gov:443",                         
+    "www.mastervolt.com:443",                
+    "www.vmware.com:443",                    
+    "openai.com:443",                        
+    "egov.uscis.gov:443",                    
+    "versantstore.pearson.com:443",          
     "www.deepl.com:443",
     # 8443 优选域名（与 443 交替分配，降低单端口拥堵与封锁风险）
     "saas.sin.fan:8443",
